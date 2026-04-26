@@ -1,0 +1,79 @@
+# ─── Python Virtual Environment ──────────────────────────────
+venv/
+env/
+ENV/
+.env/
+.venv/
+virtualenv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ─── Data Files & Datasets ───────────────────────────────────
+data/
+dataset/
+datasets/
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# ─── Trained Models (large files) ────────────────────────────
+saved_models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.hdf5
+*.pb
+*.ckpt
+*.weights
+
+# ─── Database Files ──────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-wal
+
+# ─── Jupyter Notebook Checkpoints ────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── IDE & Editor Files ──────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ─── Logs & Outputs ──────────────────────────────────────────
+logs/
+*.log
+predictions/
+wandb/
+*.out
+
+# ─── PDF Reports & Generated Files ───────────────────────────
+*.pdf
+reports/
+output/
+
+# ─── Misc ────────────────────────────────────────────────────
+*.tmp
+*.temp
+tempCodeRunnerFile.py
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Add these lines to your .gitignore
+data/
+!data/README.md
+!data/.gitkeep
+!data/train/.gitkeep
+!data/val/.gitkeep
+!data/test/.gitkeep
